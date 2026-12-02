@@ -4,7 +4,7 @@
 
 This Privacy Policy explains how **Meeting AI** (the "App"), published by **Andrea Beyer** ("the Developer", "we", "us"), handles personal data. The App is published on Google Play under the package name `fr.andreabeyer.meetingai`.
 
-Contact: **support@example.com**
+Contact: **contact@andrea-beyer.fr**
 
 ## 1. Summary
 
