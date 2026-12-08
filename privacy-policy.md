@@ -1,6 +1,6 @@
 # Privacy Policy — Meeting AI
 
-**Last updated: November 20, 2026**
+**Last updated: December 8, 2026**
 
 This Privacy Policy explains how **Meeting AI** (the "App"), published by **Andrea Beyer** ("the Developer", "we", "us"), handles personal data. The App is published on Google Play under the package name `fr.andreabeyer.meetingai`.
 
@@ -8,10 +8,9 @@ Contact: **contact@andrea-beyer.fr**
 
 ## 1. Summary
 
-- The App has **no user account and no Developer-operated servers**. Meeting data is stored on your device. To create summaries and answer questions, the App sends relevant text and selected source files to the Google Gemini API using your API key. If you enable Google Drive Auto Sync, meeting data and settings are also copied to your private Google Drive.
+- The App is the free version **1.0.4 (18)** and has **no user account and no Developer-operated servers**. There are no in-app purchases or paid entitlements. Meeting data is stored on your device. When you use an AI feature, the App sends the text or selected file needed for that feature to the Google Gemini API using your API key. If you connect Google Drive, its private backup can be restored; if you enable Auto Sync, supported meeting data and settings are also copied to your private Google Drive.
 - The App contains **no advertising and no analytics/tracking SDK**. We do not sell or share personal data for third-party advertising.
-- Speech recognition uses the service available on your phone; depending on the service and its settings, audio may be sent to its provider. Summary generation uses Google Gemini and requires an API key. The App no longer downloads Qwen or Whisper models.
-- Purchases are processed by **Google Play** and managed by **RevenueCat**; we never see your payment card details.
+- Speech recognition uses the service available on your phone; depending on that service and its settings, audio may be processed on-device or sent to its provider. Gemini features require your API key. Their availability and any charges depend on your Google AI Studio or Cloud project, billing configuration, region, model and current Google terms; the App does not promise that Gemini API use is free. The App no longer downloads Qwen or Whisper models.
 
 ## 2. Data stored on your device
 
@@ -25,27 +24,21 @@ Relevant content is sent to Google when you use Gemini-powered features. Google 
 
 You can delete any meeting at any time in the App. Uninstalling the App deletes its local data from the device. Copies already synced to Google Drive must be managed or deleted there.
 
-## 3. Data processed by third parties
+## 3. Data sent to third parties
 
 ### 3.1 Speech recognition and Google Gemini
 
-Meeting recording and imported audio transcription use the speech recognition service available on the phone. The service and whether it processes audio online depend on the device's speech provider and settings. The App sends the resulting transcript to Gemini when generating a summary, title or answer to a question.
+Meeting recording and imported audio transcription use the speech recognition service available on the phone. The service and whether it processes audio online depend on the device's speech provider and settings; the App cannot determine or control that provider's processing. When you request a summary, title or answer to a question, the App sends the relevant transcript and prompt to Gemini.
 
-Gemini processes text summaries, meeting summaries, titles, questions and answers. When you summarize a PDF or video, the selected file is uploaded to Google's Gemini API for analysis. The App uses the API key that you enter in Options; Google receives the key and the content needed to provide the requested feature. Google handles this data under its own terms and privacy policy.
-
-Google's published Gemini API pricing page states that content submitted under the free tier may be used to improve Google products, while content submitted under the paid tier is not. Review [Google's current Gemini API terms and pricing](https://ai.google.dev/gemini-api/docs/pricing) before sending sensitive material; these terms may change.
+Depending on the feature you select, Gemini receives text you submit for summarizing, translating or proofreading; meeting transcripts and questions used for summaries and chat; a selected PDF file for PDF extraction and summarization; or a selected image for text extraction. DOCX and ODT documents are extracted locally by the App, then their extracted text is sent. The App does not send ordinary meeting audio recordings to Gemini. The App sends these requests directly to Google using the API key you enter in Options; Google receives the key and the content needed for the requested feature. Google handles this data under its current terms and privacy policy. Gemini API use is not guaranteed to be free: charges or free quotas depend on your project billing status, model, feature, region and Google's current pricing and terms. Google states that unpaid services may use prompts, files and responses to improve its products and may involve human review; do not submit sensitive, confidential or personal information through unpaid services. In the EEA, Google says paid-services data terms apply to Gemini API use, including unpaid quota. Check [Google's current Gemini API terms](https://ai.google.dev/gemini-api/terms) and [pricing](https://ai.google.dev/gemini-api/docs/pricing) before use; they may change.
 
 ### 3.2 Google Drive (optional backup)
 
-When you connect Google Drive and enable Auto Sync, the App stores a private backup in your Google Drive. It includes meetings, transcripts, summaries, folders, chat histories, tool results and settings. Original audio, video and PDF files are not included. Google processes this data under its own terms and privacy policy.
+When you connect Google Drive, the App can restore an existing private backup or create one. If Auto Sync is enabled, changes to supported backup data are uploaded automatically; you can also sync or restore manually. The backup includes meeting names and dates, durations, transcripts, summaries, chat histories, folders, text, PDF, audio and video summary data (including extracted source text), and the dark-mode setting. It excludes original meeting audio recordings and original source files, including PDFs, images, audio and video. The backup is stored in Google's private `appDataFolder`. Google account email is retrieved and shown in the App to identify the connected account; OAuth tokens are stored locally and used to access Drive. Google processes this data under its own terms and privacy policy. The App's use and transfer of Google API data follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including Limited Use.
 
-### 3.3 RevenueCat (in-app purchases)
+### 3.3 Google Play
 
-The App uses the RevenueCat SDK to manage the **lifetime purchase `pro_lifetime_1`**. RevenueCat receives an anonymous user identifier and your purchase receipt in order to validate your entitlement. Payment itself is handled exclusively by Google Play. See RevenueCat's privacy policy at revenuecat.com/privacy.
-
-### 3.4 Google Play
-
-Google Play processes your download, purchase and purchase management under its own privacy policy. If you enable crash reporting at the operating-system level, Google may collect crash logs under its policies; the App itself sends no crash reports.
+Google Play processes app distribution and installation under its own privacy policy. The App has no in-app purchases. If you enable crash reporting at the operating-system level, Google may collect crash logs under its policies; the App itself sends no crash reports.
 
 ## 4. Permissions used and why
 
@@ -58,29 +51,29 @@ The App does not access your contacts, photos, location or other apps' data.
 ## 5. Legal bases (GDPR)
 
 - **Consent** (Art. 6(1)(a) GDPR): microphone access and notification permission, which you grant via the OS.
-- **Performance of a contract** (Art. 6(1)(b)): processing needed to provide the transcription/summary feature and to validate your purchase.
-- **Legitimate interest** (Art. 6(1)(f)): securing and improving the App, fraud prevention for purchases.
+- **Performance of a contract** (Art. 6(1)(b)): processing needed to provide the transcription, backup and summary features you choose.
+- **Legitimate interest** (Art. 6(1)(f)): securing and maintaining the App.
 
 ## 6. Data retention
 
 - On-device data: kept until you delete it in the App or uninstall the App.
-- Google Gemini API, Google speech recognition, Drive, RevenueCat and Google Play: according to their respective retention policies.
+- Speech recognition provider, Google Gemini API, Drive and Google Play: according to their respective retention policies. Gemini file uploads are temporary files managed by Google's API under its current file and service retention rules.
 
 ## 7. International data transfers
 
-Google Gemini API, Google speech recognition, Google Drive, Google Play and RevenueCat may transfer data internationally under their own terms and safeguards.
+The speech recognition provider on your phone, Google Gemini API, Google Drive and Google Play may transfer data internationally under their own terms and safeguards. Which Gemini data-use terms apply can depend on region and billing configuration.
 
 ## 8. Your rights
 
 Under the GDPR you have the rights of access, rectification, erasure, restriction, portability and objection, and the right to withdraw consent at any time. Under the CCPA/CPRA you have the right to know, delete and correct personal information, and to opt out of its sale or sharing — **we do not sell or share personal data**.
 
-Because the Developer holds **no personal data on its servers**, most requests are fulfilled directly on your device (delete a meeting, or uninstall the App to erase everything). For data held by RevenueCat or Google, please also exercise your rights with them directly.
+Because the Developer holds **no personal data on its servers**, you can delete local meetings in the App or uninstall the App to erase local app data. Separately manage or delete Google Drive backups in your Google Account. For data processed by Google or your phone's speech provider, please also exercise your rights with them directly.
 
 You may lodge a complaint with the CNIL (France) or with the supervisory authority of your country of residence.
 
 ## 9. Children
 
-The App is **not directed at children under 13** (under 16 in the EEA, unless parental consent is given). We do not knowingly collect personal data from children.
+The App is **not directed at children under 13** (under 16 in the EEA, unless parental consent is given). However, the Google Gemini API terms require API users to be at least 18 and prohibit using the API as part of an app directed towards or likely to be accessed by people under 18. Since Gemini is integrated into this App and the App's declared Play audience may include younger users, this statement may not meet Gemini's terms. We do not knowingly collect personal data from children. The app's target audience declaration in Play Console has not been changed.
 
 ## 10. Security
 
