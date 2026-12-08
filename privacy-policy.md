@@ -73,7 +73,7 @@ You may lodge a complaint with the CNIL (France) or with the supervisory authori
 
 ## 9. Children
 
-The App is **not directed at children under 13** (under 16 in the EEA, unless parental consent is given). However, the Google Gemini API terms require API users to be at least 18 and prohibit using the API as part of an app directed towards or likely to be accessed by people under 18. Since Gemini is integrated into this App and the App's declared Play audience may include younger users, this statement may not meet Gemini's terms. We do not knowingly collect personal data from children. The app's target audience declaration in Play Console has not been changed.
+Meeting AI is intended for adults aged 18 and over. The app is not intended for minors.
 
 ## 10. Security
 
